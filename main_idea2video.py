@@ -1,3 +1,6 @@
+import utils.http_session
+import utils.transport
+import utils.session
 import asyncio
 from pipelines.idea2video_pipeline import Idea2VideoPipeline
 
